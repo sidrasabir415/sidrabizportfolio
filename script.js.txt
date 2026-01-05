@@ -1,0 +1,21 @@
+// Welcome message when website loads
+window.onload = function () {
+    alert("Welcome to Sidra Sabir's Website!");
+};
+
+// Navigation active effect
+let navLinks = document.querySelectorAll("nav a");
+
+navLinks.forEach(link => {
+    link.addEventListener("click", function () {
+        navLinks.forEach(item => item.style.color = "white");
+        this.style.color = "#ffd54f";
+    });
+});
+
+// Contact click message
+let contactLink = document.querySelector("nav a:last-child");
+
+contactLink.addEventListener("click", function () {
+    alert("You can contact Sidra Sabir at: sidrasabir@gmail.com");
+});

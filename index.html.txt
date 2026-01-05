@@ -1,0 +1,160 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Sidra Sabir | Official Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+         }<script src="script.js"></script>
+
+
+        header {
+            background-color: #6a1b9a;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #4a148c;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            margin: 20px auto;
+            width: 70%;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #4a148c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sidra Sabir</h1>
+    <p>Welcome to My Official Website</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            Hello! My name is Sidra Sabir.  
+            This is my personal website where you can learn more about me and my work.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>My Services</h2>
+        <p>
+            Web Design <br>
+            Graphic Design <br>
+            Freelancing <br>
+            Online Work
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Contact Me</h2>
+        <p>
+            Email: sidrasabir@gmail.com <br>
+            Phone: 0300-0000000
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Sidra Sabir | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
